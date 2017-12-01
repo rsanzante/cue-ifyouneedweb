@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Berlin20081003/CUEBerlin20081003.zip';
+listaFotos = [['img/Berlin20081003/ftBerlin20081003_001.jpg', 'Picture by CUE (CC-by-sa 3.0)'], ['img/Berlin20081003/ftBerlin20081003_002.jpg', 'Picture by CUE (CC-by-sa 3.0)'], ['img/Berlin20081003/ftBerlin20081003_003.jpg', 'Picture by CUE (CC-by-sa 3.0)'], ['img/Berlin20081003/ftBerlin20081003_004.jpg', 'Picture by CUE (CC-by-sa 3.0)']];

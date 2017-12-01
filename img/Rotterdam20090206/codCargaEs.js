@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Rotterdam20090206/CUERotterdam20090206.zip';
+listaFotos = [['img/Rotterdam20090206/ftRotterdam20090206_001.jpg', 'Foto de Bruno Listopad (Copyrighted)'], ['img/Rotterdam20090206/ftRotterdam20090206_002.jpg', 'Foto de Bruno Listopad (Copyrighted)'], ['img/Rotterdam20090206/ftRotterdam20090206_003.jpg', 'Foto de Bruno Listopad (Copyrighted)'], ['img/Rotterdam20090206/ftRotterdam20090206_004.jpg', 'Foto de Bruno Listopad (Copyrighted)'], ['img/Rotterdam20090206/ftRotterdam20090206_005.jpg', 'Foto de Bruno Listopad (Copyrighted)']];

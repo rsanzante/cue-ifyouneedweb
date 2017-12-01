@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Berlin20080704/CUEBerlin20080704.zip';
+listaFotos = [['img/Berlin20080704/ftBerlin20080704_001.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_002.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_003.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_004.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_005.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_006.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)'], ['img/Berlin20080704/ftBerlin20080704_007.jpg', 'Foto de Stephanie Kiefferthe (Copyrighted)']];

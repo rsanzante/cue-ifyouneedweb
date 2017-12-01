@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Madrid20090904/CUEMadrid20090904.zip';
+listaFotos = [['img/Madrid20090904/ftMadrid20090904_001.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_002.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_003.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_004.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_005.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_006.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)'], ['img/Madrid20090904/ftMadrid20090904_007.jpg', 'Picture by CUE Madrid (CC-by-sa 3.0)']];

@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Rotterdam20090501/CUERotterdam20090501.zip';
+listaFotos = [['img/Rotterdam20090501/ftRotterdam20090501_001.jpg', 'Foto de CUE Rotterdam (CC-by-sa 3.0)'], ['img/Rotterdam20090501/ftRotterdam20090501_002.jpg', 'Foto de CUE Rotterdam (CC-by-sa 3.0)'], ['img/Rotterdam20090501/ftRotterdam20090501_003.jpg', 'Foto de CUE Rotterdam (CC-by-sa 3.0)'], ['img/Rotterdam20090501/ftRotterdam20090501_004.jpg', 'Foto de CUE Rotterdam (CC-by-sa 3.0)']];

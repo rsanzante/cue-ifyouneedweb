@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Riga20080905/CUERiga20080905.zip';
+listaFotos = [['img/Riga20080905/ftRiga20080905_001.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_002.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_003.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_004.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_005.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_006.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)'], ['img/Riga20080905/ftRiga20080905_007.jpg', 'Foto de NOASS Gallery (CC-by-sa 3.0)']];

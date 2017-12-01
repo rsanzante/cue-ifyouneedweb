@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Riga20090905/CUERiga20090905.zip';
+listaFotos = [['img/Riga20090905/ftRiga20090905_001.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_002.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_003.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_004.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_005.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_006.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)'], ['img/Riga20090905/ftRiga20090905_007.jpg', 'Picture by CUE Riga (CC-by-sa 3.0)']];

@@ -1,0 +1,1 @@
+window.addEvent("domready",function(){var A={dsplzHaciaIzq:false};datosBotonesFlecha=new Hash({btLeerMas:A,btEscribirRumor:A});GestorBotonesFlecha.configurarBotonesFlecha(datosBotonesFlecha)});

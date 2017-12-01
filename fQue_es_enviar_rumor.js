@@ -1,0 +1,1 @@
+var campos=[];function limpiar(){campos.setProperty("value","")}window.addEvent("domready",function(){campos=$$(".campoForm");botLimpiar=$("botLimpiar");if(botLimpiar!=null){botLimpiar.addEvent("click",limpiar)}TransparentaForms();GestorBotonesFlecha.configurarBotonesFlecha(new Hash({btVolver:{dsplzHaciaIzq:false}}))});

@@ -1,0 +1,3 @@
+opcionesFotos = 0;
+rutaZip = 'img/Riga20090501/CUERiga20090501.zip';
+listaFotos = [['img/Riga20090501/ftRiga20090501_001.jpg', 'Foto de Kate Pavula (CC-by-nc-nd 3.0)'], ['img/Riga20090501/ftRiga20090501_002.jpg', 'Foto de Kate Pavula (CC-by-nc-nd 3.0)'], ['img/Riga20090501/ftRiga20090501_003.jpg', 'Foto de Kate Pavula (CC-by-nc-nd 3.0)'], ['img/Riga20090501/ftRiga20090501_004.jpg', 'Foto de Kate Pavula (CC-by-nc-nd 3.0)'], ['img/Riga20090501/ftRiga20090501_005.jpg', 'Foto de Kate Pavula (CC-by-nc-nd 3.0)']];

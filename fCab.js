@@ -1,0 +1,1 @@
+window.addEvent("domready",function(){GestorBotonesFlecha.autoConfigurarBotonesFlecha();if(Browser.Engine.trident4==true){$("contEntradilla1").setStyle("width","35%");$("contEntradilla2").setStyle("width","35%")}});
